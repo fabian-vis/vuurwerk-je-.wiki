@@ -1,9 +1,33 @@
 # Week 1
 
-Ik ben begonnen met het kiezen van een opdracht. Ik heb gekozen voor de vuurwerkshow. Ik denk dat hier genoeg uitdaging ligt aangezien dit mijn eerste keer is dat ik met animaties ga werken. Ik heb na veel proberen eindelijk een css animatie gemaakt die een beetje lijkt op een vuurwerk. Ik heb bij het vuurwerk ook gebruik gemaakt van de ::before selector. *The before selector inserts something before the content of each selected element(s).* Hierdoor krijgt het vuurwerk dat effect van dat het verschuift van rechts naar links wat een cool effect is in mijn ogen
+Ik ben begonnen met het kiezen van een opdracht. Ik heb gekozen voor de vuurwerkshow. Ik denk dat hier genoeg uitdaging ligt aangezien dit mijn eerste keer is dat ik met animaties ga werken. Ik heb na veel proberen eindelijk een css animatie gemaakt die een beetje lijkt op een vuurwerk. Ik heb bij het vuurwerk ook gebruik gemaakt van de ::before selector. *The before selector inserts something before the content of each selected element(s).* Hierdoor krijgt het vuurwerk dat effect van dat het verschuift van rechts naar links wat een cool effect is in mijn ogen.
 
-Verder probeerde ik werkend te krijgen dat er een light en dark mode thema in mijn website zit. Dit is nog niet helemaal gelukt omdat ik er niet helemaal uitkwam met de visiblity en het werken met custom properties die trouwens ook helemaal nieuw zijn voor mij
+Verder probeerde ik werkend te krijgen dat er een light en dark mode thema in mijn website zit. Dit is nog niet helemaal gelukt omdat ik er niet helemaal uitkwam met de visiblity en het werken met custom properties die trouwens ook helemaal nieuw zijn voor mij. Ik ben er trots op hoe ik gebruik heb gemaakt van custos properties (S/O naar Sanne voor de tip trouwens!)
 
+## Voorbeeldje van mijn gebruik van custom properties 
+Ik heb hier 12 verschillende articles die allemaal een andere kant op moeten en allemaal anders geroteerd moeten worden. Ik kan bij elke individuele article het sommetje neerzetten om deze berekening te doen. Dit is natuurlijk allemaal veel makkelijker te maken doormiddel van custom properties. 
+
+Wat ik dus gedaan heb is:
+```css
+section:not(:last-child) > article {
+	transform: rotate(Calc(30deg*var(--index)))translateY(-15px);
+}
+```
+Zoals je kunt zien heb ik een custom property genaamd index aangemaakt. Deze index staat gelijk aan het aantal keer wat ik de graden doe om zo een perfecte cirkel te maken. Dit ziet er dan zo uit voor elk article: 
+```css
+section:not(:last-child) > article:nth-child(1) {
+	--index: 0;
+}
+
+section:not(:last-child) > article:nth-child(2) {
+	--index: 1;
+}
+
+section:not(:last-child) > article:nth-child(3) {
+	--index: 2;
+}
+```
+Een stuk cleaner :)
 # Week 2
 
 Ik ben verder gegaan met waar ik vorige week met vast zat: De light and dark thema modus. Het is mij uiteindelijk gelukt doormiddel van een checkbox met input:checked dat de background van de website veranderd.
