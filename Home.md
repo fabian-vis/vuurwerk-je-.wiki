@@ -1,6 +1,6 @@
 # Week 1
 
-Ik ben begonnen met het kiezen van een opdracht. Ik heb gekozen voor de vuurwerkshow. Ik denk dat hier genoeg uitdaging ligt aangezien dit mijn eerste keer is dat ik met animaties ga werken. Ik heb na veel proberen eindelijk een css animatie gemaakt die een beetje lijkt op een vuurwerk. Ik heb bij het vuurwerk ook gebruik gemaakt van de ::before selector. *The before selector inserts something before the content of each selected element(s).* Hierdoor krijgt het vuurwerk dat effect van dat het verschuift van rechts naar links wat een cool effect is in mijn ogen.
+Ik ben begonnen met het kiezen van een opdracht. Ik heb gekozen voor de vuurwerkshow. Ik denk dat hier genoeg uitdaging ligt aangezien dit mijn eerste keer is dat ik met animaties ga werken. Ik heb na veel proberen eindelijk een css animatie gemaakt die een beetje lijkt op vuurwerk. Ik heb bij het vuurwerk ook gebruik gemaakt van de ::before selector. *The before selector inserts something before the content of each selected element(s).* Hierdoor krijgt het vuurwerk dat effect van dat het verschuift van rechts naar links wat een cool effect is in mijn ogen.
 
 Verder probeerde ik werkend te krijgen dat er een light en dark mode thema in mijn website zit. Dit is nog niet helemaal gelukt omdat ik er niet helemaal uitkwam met de visiblity en het werken met custom properties die trouwens ook helemaal nieuw zijn voor mij. Ik ben er trots op hoe ik gebruik heb gemaakt van custos properties (S/O naar Sanne voor de tip trouwens!)
 
@@ -30,7 +30,7 @@ section:not(:last-child) > article:nth-child(3) {
 Een stuk cleaner :)
 # Week 2
 
-Ik ben verder gegaan met waar ik vorige week met vast zat: De light and dark thema modus. Het is mij uiteindelijk gelukt doormiddel van een checkbox met input:checked dat de background van de website veranderd.
+Ik ben verder gegaan met waar ik vorige week met vast zat: De light and dark thema modus. Het is mij uiteindelijk gelukt doormiddel van een checkbox met input:checked dat de background van de website veranderd. Dit uitzoeken van hoe je iets kan laten doen na het aanvinken van een checkbox zonder javascript was nog wel een dingetje maar ik ben blij dat het gelukt is.
 ```css
 input[type="checkbox"]:nth-of-type(2):checked ~ main p {
 	animation: laterAarde 1s forwards;
@@ -38,7 +38,7 @@ input[type="checkbox"]:nth-of-type(2):checked ~ main p {
   }
 ```
 
-Ook is het mij gelukt dat de website zich aanpast aan de thema voorkeur van de gebruiker. Dit is gelukt doormiddel van: media (prefers-color-scheme: light). Hier ben ik persoonlijk heel erg trots op omdat ik dit een gave feature vind.
+Ook is het mij gelukt dat de website zich aanpast aan de thema voorkeur van de gebruiker. Dit is gelukt doormiddel van: media (prefers-color-scheme: light). Hier ben ik persoonlijk heel erg trots op omdat ik dit een gave feature vind die je op normale websites ook zou kunnen implementeren.
 
 ```css
 background-color: var(--background-color);
@@ -99,7 +99,9 @@ Ook heb ik nog wat meer aan de details gewerkt. De pijlen van de vuurpijl waren 
 
 ### Reflectie leerproces
 
-Als ik kijk naar hoeveel ik wel niet in vier weken geleerd heb ben ik zeer tevreden. Ik heb voor deze tijd oprecht nog nooit met enige vorm van animaties gewerkt. Wat ik bijvoorbeeld leuk vond is dat ik in week 2 bij Web Apps from Scratch animaties op de website begon toe te voegen die ik in week 1 bij CSS geleerd heb
+Als ik kijk naar hoeveel ik wel niet in vier weken geleerd heb ben ik zeer tevreden. Ik heb voor deze tijd oprecht nog nooit met enige vorm van animaties gewerkt. Wat ik bijvoorbeeld leuk vond is dat ik in week 2 bij Web Apps from Scratch animaties op de website begon toe te voegen die ik in week 1 bij CSS geleerd had. Ook was het gebruik van custom properties voor mij nieuw en heb ik echt ingezien hoe handig custom properties wel niet kunnen zijn.
+
+Ik ben ook van mening dat deze manier van leren echt super fijn voor mij is. Je leert een paar begrippen en kan gelijk zelf aan de slag waardoor je het beter op kan slaan.
 
 
 
