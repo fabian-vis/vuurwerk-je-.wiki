@@ -78,7 +78,7 @@ Ook heb ik een leuke hidden feature toegevoegd. Ik heb een extra checkbox gemaak
 Verder ben ik begonnen met een ander soort vuurwerk maken zodat ik verschillende technieken onder de knie kan krijgen van animaties. Dit ging nog niet helemaal lekker dus hier ga ik volgende week mee verder.
 
 ## Week 3
-<img width="667" alt="Schermafbeelding 2022-03-09 om 09 38 33" src="https://user-images.githubusercontent.com/70572501/157404055-e23b132f-45e6-4d0b-97bf-ba7a528b3f6d.png">
+<img width="1297" alt="Schermafbeelding 2022-03-09 om 15 45 08" src="https://user-images.githubusercontent.com/70572501/157465017-600f5b13-4161-4b33-a725-6ff4766bee51.png">
 
 Ik ben begonnen met het maken van buttons die eruit zien als detonators. Dit heb ik gedaan met clip-path. Ook heb ik er animaties aan toegevoegd om te er wat meer interactie aan te geven. Verder heb ik mijn vuurwerk afgemaakt die op een andere manier werkt. Dit was nog wel even uitzoeken maar uiteindelijk is het mij gelukt met custom properties.
 
