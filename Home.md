@@ -75,11 +75,11 @@ background-color: var(--background-color);
 
 Ook heb ik een leuke hidden feature toegevoegd. Ik heb een extra checkbox gemaakt en wanneer daar op geklikt wordt komt er een soort atoombom naar beneden en die explodeerd op weergaloze wijze. Hier heb ik gebruik moeten maken van veel verschillende soorten animaties, zoals het aanpassen van de box shadow of het translate en rotaten van een object. Ook heb ik voor het figuur van de atoombom clip-path gebruikt.
 
-Verder ben ik begonnen met een ander soort vuurwerk maken zodat ik verschillende technieken onder de knie kan krijgen.
+Verder ben ik begonnen met een ander soort vuurwerk maken zodat ik verschillende technieken onder de knie kan krijgen van animaties. Dit ging nog niet helemaal lekker dus hier ga ik volgende week mee verder.
 ### Week 3
 <img width="667" alt="Schermafbeelding 2022-03-09 om 09 38 33" src="https://user-images.githubusercontent.com/70572501/157404055-e23b132f-45e6-4d0b-97bf-ba7a528b3f6d.png">
 
-Ik ben begonnen met het maken van buttons die eruit zien als detonators. Dit heb ik gedaan met clip-path. Ook heb ik er animaties aan toegevoegd om te er wat meer interactie aan te geven. Verder heb ik mijn vuurwerk afgemaakt die op een andere manier werkt.
+Ik ben begonnen met het maken van buttons die eruit zien als detonators. Dit heb ik gedaan met clip-path. Ook heb ik er animaties aan toegevoegd om te er wat meer interactie aan te geven. Verder heb ik mijn vuurwerk afgemaakt die op een andere manier werkt. Dit was nog wel even uitzoeken maar uiteindelijk is het mij gelukt met custom properties.
 
 ### Week 4
 
@@ -94,6 +94,12 @@ Dit is het voorbeeld wat ik na probeerde te maken en hier ben ik mee gekomen:
 Ik heb hierna even met Sanne gezetten wat ik kon verbeteren en ik heb er nu 1 div van gemaakt met een ::before en conic gradiënt gebruikt. Dit is het eind resultaat nu.
 
 <img width="135" alt="Schermafbeelding 2022-03-09 om 13 54 23" src="https://user-images.githubusercontent.com/70572501/157445656-41dc5034-a571-4084-9b4a-82fc0df23755.png">
+
+Ook heb ik nog wat meer aan de details gewerkt. De pijlen van de vuurpijl waren tot nu toe alleen nog maar puntjes. Ik heb ze veranderd naar vuurpijltjes met clip path en een gradiënt. Ik heb ook een gradiënt toegevoegd op de achtergrond en het gras en als laatste heb ik wolkjes toegevoegd die infinite door animeren.
+
+### Reflectie leerproces
+
+Als ik kijk naar hoeveel ik wel niet in vier weken geleerd heb ben ik zeer tevreden. Ik heb voor deze tijd oprecht nog nooit met enige vorm van animaties gewerkt. Wat ik bijvoorbeeld leuk vond is dat ik in week 2 bij Web Apps from Scratch animaties op de website begon toe te voegen die ik in week 1 bij CSS geleerd heb
 
 
 
