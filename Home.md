@@ -101,7 +101,7 @@ Ook heb ik nog wat meer aan de details gewerkt. De pijlen van de vuurpijl waren 
 
 Als ik kijk naar hoeveel ik wel niet in vier weken geleerd heb ben ik zeer tevreden. Ik heb voor deze tijd oprecht nog nooit met enige vorm van animaties gewerkt. Wat ik bijvoorbeeld leuk vond is dat ik in week 2 bij Web Apps from Scratch animaties op de website begon toe te voegen die ik in week 1 bij CSS geleerd had. Ook was het gebruik van custom properties voor mij nieuw en heb ik echt ingezien hoe handig custom properties wel niet kunnen zijn.
 
-Ik ben ook van mening dat deze manier van leren echt super fijn voor mij is. Je leert een paar begrippen en kan gelijk zelf aan de slag waardoor je het beter op kan slaan.
+Ik ben ook van mening dat deze manier van leren echt super fijn voor mij is. Je leert een paar begrippen en kan gelijk zelf aan de slag waardoor je het beter op kan slaan. Ik vind t super tof om deze nieuwe onderwerpen geleerd te hebben en ik kan sowieso aan de slag met deze nieuwe geleerde kennis :).
 
 
 
