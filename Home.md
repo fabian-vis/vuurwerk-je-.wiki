@@ -83,7 +83,17 @@ Ik ben begonnen met het maken van buttons die eruit zien als detonators. Dit heb
 
 ### Week 4
 
-Ik ben niet helemaal tevreden mede manier waarop de knoppen eruit zien. Dit kreeg ik ook als feedback. Wat ik wil gaan doen is wat meer detail geven aan de knoppen zodat ze er wat meer uitspringen.
+Ik ben niet helemaal tevreden mede manier waarop de knoppen eruit zien. Dit kreeg ik ook als feedback. Wat ik wil gaan doen is wat meer detail geven aan de knoppen zodat ze er wat meer uitspringen. Ik heb ervoor gekozen om een Minecraft lever na te maken in 2d.
+
+<img width="137" alt="Schermafbeelding 2022-03-09 om 11 44 09" src="https://user-images.githubusercontent.com/70572501/157426201-efebd1f0-aa01-4c3b-a07a-e02f6b6e38f3.png">
+
+Dit is het voorbeeld wat ik na probeerde te maken en hier ben ik mee gekomen:
+
+<img width="122" alt="Schermafbeelding 2022-03-09 om 11 44 42" src="https://user-images.githubusercontent.com/70572501/157426291-86f5a0c3-bd6b-417f-8bfe-c735fc22edd0.png">
+
+Ik heb hierna even met Sanne gezetten wat ik kon verbeteren en ik heb er nu 1 div van gemaakt met een ::before en conic gradiënt gebruikt. Dit is het eind resultaat nu.
+
+<img width="135" alt="Schermafbeelding 2022-03-09 om 13 54 23" src="https://user-images.githubusercontent.com/70572501/157445656-41dc5034-a571-4084-9b4a-82fc0df23755.png">
 
 
 
