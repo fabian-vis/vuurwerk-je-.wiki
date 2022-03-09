@@ -76,3 +76,14 @@ background-color: var(--background-color);
 Ook heb ik een leuke hidden feature toegevoegd. Ik heb een extra checkbox gemaakt en wanneer daar op geklikt wordt komt er een soort atoombom naar beneden en die explodeerd op weergaloze wijze. Hier heb ik gebruik moeten maken van veel verschillende soorten animaties, zoals het aanpassen van de box shadow of het translate en rotaten van een object. Ook heb ik voor het figuur van de atoombom clip-path gebruikt.
 
 Verder ben ik begonnen met een ander soort vuurwerk maken zodat ik verschillende technieken onder de knie kan krijgen.
+### Week 3
+<img width="667" alt="Schermafbeelding 2022-03-09 om 09 38 33" src="https://user-images.githubusercontent.com/70572501/157404055-e23b132f-45e6-4d0b-97bf-ba7a528b3f6d.png">
+
+Ik ben begonnen met het maken van buttons die eruit zien als detonators. Dit heb ik gedaan met clip-path. Ook heb ik er animaties aan toegevoegd om te er wat meer interactie aan te geven. Verder heb ik mijn vuurwerk afgemaakt die op een andere manier werkt.
+
+### Week 4
+
+Ik ben niet helemaal tevreden mede manier waarop de knoppen eruit zien. Dit kreeg ik ook als feedback. Wat ik wil gaan doen is wat meer detail geven aan de knoppen zodat ze er wat meer uitspringen.
+
+
+
